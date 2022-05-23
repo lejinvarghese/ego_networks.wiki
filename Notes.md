@@ -14,4 +14,9 @@
 
 ## Introduction
 
+General complex system characteristic:
+- High cardinality
+- Interact in non linear ways
+- Collective behaviour can be different from an aggregation of individual behaviour, it **emerges** from the part dynamics.
+
 
